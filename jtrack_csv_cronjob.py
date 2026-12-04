@@ -590,7 +590,8 @@ def write_csv(study_id, csv_data):
                      sensor_names[10] + " n_batches", sensor_names[10] + " last_time_received",
                      sensor_names[11] + " n_batches", sensor_names[11] + " last_time_received",
                      sensor_names[12] + " n_batches", sensor_names[12] + " last_time_received",
-                     sensor_names[13] + " n_batches", sensor_names[13] + " last_time_received", "app"]
+                     sensor_names[13] + " n_batches", sensor_names[13] + " last_time_received", "app",
+                     "homeBeacon n_batches", "homeBeacon last_time_received"]
 
         writer.writerow(data_keys)
         for row_number in range(len(csv_data)):
@@ -613,7 +614,8 @@ def write_csv(study_id, csv_data):
                              check_key(data_keys[28], csv_row), check_key(data_keys[29], csv_row),
                              check_key(data_keys[30], csv_row), check_key(data_keys[31], csv_row),
                              check_key(data_keys[32], csv_row), check_key(data_keys[33], csv_row),
-                             check_key(data_keys[34], csv_row), check_key(data_keys[35], csv_row)])
+                             check_key(data_keys[34], csv_row), check_key(data_keys[35], csv_row),
+                             check_key(data_keys[36], csv_row), check_key(data_keys[37], csv_row)])
 
     if os.path.isfile(storage_folder + '/jutrack_dashboard_' + study_id + '.csv'):
         os.chown(storage_folder + '/jutrack_dashboard_' + study_id + '.csv', uid, gid)
